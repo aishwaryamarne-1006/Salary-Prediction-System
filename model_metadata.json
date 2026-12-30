@@ -1,0 +1,222 @@
+{
+    "model_name": "Multiple Linear Regression",
+    "comparative_model": "Random Forest Regressor",
+    "target": "Annual_Salary",
+    "features": [
+        "Age",
+        "Years_of_Experience",
+        "Education_Level",
+        "Job_Title",
+        "Location"
+    ],
+    "transformed_feature_names": [
+        "Age",
+        "Years_of_Experience",
+        "Education_Level_Bachelor's",
+        "Education_Level_High School",
+        "Education_Level_Master's",
+        "Education_Level_PhD",
+        "Job_Title_Business Analyst",
+        "Job_Title_Cloud Architect",
+        "Job_Title_Data Analyst",
+        "Job_Title_Data Scientist",
+        "Job_Title_DevOps Engineer",
+        "Job_Title_Full Stack Developer",
+        "Job_Title_Machine Learning Engineer",
+        "Job_Title_Product Manager",
+        "Job_Title_QA Engineer",
+        "Job_Title_Senior Software Engineer",
+        "Job_Title_Software Engineer",
+        "Job_Title_UI/UX Designer",
+        "Location_Bangalore",
+        "Location_Chennai",
+        "Location_Delhi-NCR",
+        "Location_Hyderabad",
+        "Location_Mumbai",
+        "Location_Pune"
+    ],
+    "intercept": 2007442.4216388185,
+    "coefficients": {
+        "Age": 48257.05125106601,
+        "Years_of_Experience": 454401.7762565763,
+        "Education_Level_Bachelor's": -103665.40591409085,
+        "Education_Level_High School": -209507.11471512952,
+        "Education_Level_Master's": 57945.51847998898,
+        "Education_Level_PhD": 255227.0021492308,
+        "Job_Title_Business Analyst": -404881.20665732137,
+        "Job_Title_Cloud Architect": 803686.8683498915,
+        "Job_Title_Data Analyst": -499794.7859187799,
+        "Job_Title_Data Scientist": 139056.7379674069,
+        "Job_Title_DevOps Engineer": -27129.16651875942,
+        "Job_Title_Full Stack Developer": -220808.39065889746,
+        "Job_Title_Machine Learning Engineer": 239155.64189704173,
+        "Job_Title_Product Manager": 689690.8442813514,
+        "Job_Title_QA Engineer": -591318.6904375332,
+        "Job_Title_Senior Software Engineer": 436625.12477573095,
+        "Job_Title_Software Engineer": -128315.32731695595,
+        "Job_Title_UI/UX Designer": -435967.6497631743,
+        "Location_Bangalore": 41261.04342076794,
+        "Location_Chennai": -32392.04002887697,
+        "Location_Delhi-NCR": 2035.3365758371756,
+        "Location_Hyderabad": -14094.117874811605,
+        "Location_Mumbai": 24171.180069966107,
+        "Location_Pune": -20981.40216288255
+    },
+    "top_coefficients": [
+        {
+            "feature": "Job_Title_Cloud Architect",
+            "coefficient": 803686.8683498915
+        },
+        {
+            "feature": "Job_Title_Product Manager",
+            "coefficient": 689690.8442813514
+        },
+        {
+            "feature": "Job_Title_QA Engineer",
+            "coefficient": -591318.6904375332
+        },
+        {
+            "feature": "Job_Title_Data Analyst",
+            "coefficient": -499794.7859187799
+        },
+        {
+            "feature": "Years_of_Experience",
+            "coefficient": 454401.7762565763
+        },
+        {
+            "feature": "Job_Title_Senior Software Engineer",
+            "coefficient": 436625.12477573095
+        },
+        {
+            "feature": "Job_Title_UI/UX Designer",
+            "coefficient": -435967.6497631743
+        },
+        {
+            "feature": "Job_Title_Business Analyst",
+            "coefficient": -404881.20665732137
+        },
+        {
+            "feature": "Education_Level_PhD",
+            "coefficient": 255227.0021492308
+        },
+        {
+            "feature": "Job_Title_Machine Learning Engineer",
+            "coefficient": 239155.64189704173
+        },
+        {
+            "feature": "Job_Title_Full Stack Developer",
+            "coefficient": -220808.39065889746
+        },
+        {
+            "feature": "Education_Level_High School",
+            "coefficient": -209507.11471512952
+        },
+        {
+            "feature": "Job_Title_Data Scientist",
+            "coefficient": 139056.7379674069
+        },
+        {
+            "feature": "Job_Title_Software Engineer",
+            "coefficient": -128315.32731695595
+        },
+        {
+            "feature": "Education_Level_Bachelor's",
+            "coefficient": -103665.40591409085
+        },
+        {
+            "feature": "Education_Level_Master's",
+            "coefficient": 57945.51847998898
+        },
+        {
+            "feature": "Age",
+            "coefficient": 48257.05125106601
+        },
+        {
+            "feature": "Location_Bangalore",
+            "coefficient": 41261.04342076794
+        },
+        {
+            "feature": "Location_Chennai",
+            "coefficient": -32392.04002887697
+        },
+        {
+            "feature": "Job_Title_DevOps Engineer",
+            "coefficient": -27129.16651875942
+        },
+        {
+            "feature": "Location_Mumbai",
+            "coefficient": 24171.180069966107
+        },
+        {
+            "feature": "Location_Pune",
+            "coefficient": -20981.40216288255
+        },
+        {
+            "feature": "Location_Hyderabad",
+            "coefficient": -14094.117874811605
+        },
+        {
+            "feature": "Location_Delhi-NCR",
+            "coefficient": 2035.3365758371756
+        }
+    ],
+    "metrics": {
+        "linear_regression": {
+            "mae": 97233.90458505378,
+            "mse": 16560082079.750072,
+            "rmse": 128685.98245244146,
+            "r2": 0.9747497684030512,
+            "residual_std": 128487.99997534021
+        },
+        "random_forest": {
+            "mae": 80236.44819230864,
+            "mse": 12625034105.42622,
+            "rmse": 112361.17703827341,
+            "r2": 0.9807497913629785
+        }
+    },
+    "dataset_summary": {
+        "total_records": 3201,
+        "train_records": 2560,
+        "test_records": 641,
+        "avg_salary": 1993445.3920649798,
+        "median_salary": 1772500.0,
+        "max_salary": 6188600.0,
+        "min_salary": 742100.0,
+        "avg_experience": 5.270433145009416
+    },
+    "categories": {
+        "Job_Title": [
+            "Business Analyst",
+            "Cloud Architect",
+            "Data Analyst",
+            "Data Scientist",
+            "DevOps Engineer",
+            "Full Stack Developer",
+            "Machine Learning Engineer",
+            "Product Manager",
+            "QA Engineer",
+            "Senior Software Engineer",
+            "Software Engineer",
+            "UI/UX Designer"
+        ],
+        "Education_Level": [
+            "High School",
+            "Bachelor's",
+            "Master's",
+            "PhD"
+        ],
+        "Location": [
+            "Bangalore",
+            "Chennai",
+            "Delhi-NCR",
+            "Hyderabad",
+            "Mumbai",
+            "Pune"
+        ],
+        "Age_min": 21,
+        "Age_max": 50,
+        "Experience_min": 0.1,
+        "Experience_max": 24.2
+    }
+}
